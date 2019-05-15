@@ -1,5 +1,5 @@
 ``` go
-Feature : Step
+Feature : change step
 ```
 ```go
    Scenario : Student change his step
