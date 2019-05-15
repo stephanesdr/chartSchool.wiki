@@ -1,5 +1,5 @@
 ``` go
-Feature : questions
+Feature : ask questions
 ```
 ```go
    Scenario : Student ask a question
