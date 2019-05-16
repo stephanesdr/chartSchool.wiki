@@ -1,7 +1,7 @@
 # Without logged user
 https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
-# Out of classes
+# Out of course
 
 ### Teacher DASHBOARD 
 
@@ -19,7 +19,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 2. List of teachers :
 
-# During a class
+# During a course
 
 ### Teacher CLASSBOARD 
 
