@@ -9,7 +9,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 2. List of courses : https://github.com/stephanesdr/chartSchool/wiki/Teacher-consult-its-courses
 
-3. List of students : https://github.com/stephanesdr/chartSchool/wiki/Teacher-see-list-of-students
+3. List of students : 
 
 4. Add students to course : https://github.com/stephanesdr/chartSchool/wiki/Teacher-invite-Students-to-his-class
 
@@ -27,7 +27,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 2. Step list : 
 
-3. Online students : 
+3. Online students : https://github.com/stephanesdr/chartSchool/wiki/Teacher-see-list-of-students
 
 4. Questions : https://github.com/stephanesdr/chartSchool/wiki/Teacher-deals-with-questions
 
