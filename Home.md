@@ -16,12 +16,13 @@ https://github.com/stephanesdr/chartSchool/wiki/Problem-solved
 
 ### Index - USER STORIES - SPRINT 1
 
-* lien vers les pages
-* lien vers les pages
+* [Link to US]()
+* [Link to US]()
 
 ### Index - USER STORIES - SPRINT 2
 
-* [Link 1]()
+* [Link to US]()
+* [Link to US]()
 
 ### [DataBase Visualization](link)
 ![DB](link)
