@@ -11,6 +11,8 @@ https://github.com/stephanesdr/chartSchool/wiki/Teacher-invite-Students-to-his-c
 
 https://github.com/stephanesdr/chartSchool/wiki/Teacher-consult-its-courses
 
+https://github.com/stephanesdr/chartSchool/wiki/Teacher-deals-with-questions
+
 ### Student DASHBOARD
 
 link to US
