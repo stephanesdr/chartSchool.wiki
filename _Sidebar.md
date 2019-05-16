@@ -7,3 +7,5 @@
 [Issues](https://github.com/stephanesdr/chartSchool/wiki/Issues)
 
 [Problem solved](https://github.com/stephanesdr/chartSchool/wiki/Problem-solved)
+
+[DB](https://user-images.githubusercontent.com/38986273/57856541-99097880-77ed-11e9-842f-953a775eda89.png)
