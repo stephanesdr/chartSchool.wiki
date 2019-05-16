@@ -5,13 +5,13 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 ### Teacher DASHBOARD 
 
-https://github.com/stephanesdr/chartSchool/wiki/Teacher-create-classes
+1. Create a course : https://github.com/stephanesdr/chartSchool/wiki/Teacher-create-classes
 
-https://github.com/stephanesdr/chartSchool/wiki/Teacher-invite-Students-to-his-class
+2. List of courses : https://github.com/stephanesdr/chartSchool/wiki/Teacher-consult-its-courses
 
-https://github.com/stephanesdr/chartSchool/wiki/Teacher-consult-its-courses
+3. List of students : 
 
-https://github.com/stephanesdr/chartSchool/wiki/Teacher-deals-with-questions
+4. Add students to course : https://github.com/stephanesdr/chartSchool/wiki/Teacher-invite-Students-to-his-class
 
 ### Student DASHBOARD
 
@@ -21,7 +21,7 @@ link to US
 
 ### Teacher CLASSBOARD 
 
-link to US
+https://github.com/stephanesdr/chartSchool/wiki/Teacher-deals-with-questions
 
 ### Student CLASSBOARD 
 
