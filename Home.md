@@ -14,11 +14,11 @@ https://github.com/stephanesdr/chartSchool/wiki/Issues
 
 https://github.com/stephanesdr/chartSchool/wiki/Problem-solved
 
-### Index - USER STORIES - SPRINT 1
+### Index - USER STORIES - SPRINT 1 - Single Page App
 
 https://github.com/stephanesdr/chartSchool/wiki/Index---USER-STORIES---SPRINT-1
 
-### Index - USER STORIES - SPRINT 2
+### Index - USER STORIES - SPRINT 2 - Full AJAX
 
 https://github.com/stephanesdr/chartSchool/wiki/Index---USER-STORIES---SPRINT-2
 
