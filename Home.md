@@ -4,7 +4,7 @@
 
 ### Client review
 
-link
+https://github.com/stephanesdr/chartSchool/wiki/Client-review
 
 ### Issues
 
