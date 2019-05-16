@@ -25,5 +25,5 @@ https://github.com/stephanesdr/chartSchool/wiki/Problem-solved
 * [Link to US]()
 
 ### [DataBase Visualization](link)
-![DB](link)
+![db_schoolChart_2](https://user-images.githubusercontent.com/38986273/57844472-6b620680-77d0-11e9-9a3c-edb82d6dd233.png)
 
