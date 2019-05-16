@@ -15,19 +15,31 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 ### Student DASHBOARD
 
-link to US
+1. List of courses :
+
+2. List of teachers :
 
 # During a class
 
 ### Teacher CLASSBOARD 
 
-https://github.com/stephanesdr/chartSchool/wiki/Teacher-deals-with-questions
+1. Course resume : 
+
+2. Step list : 
+
+3. Online students : 
+
+4. Questions : https://github.com/stephanesdr/chartSchool/wiki/Teacher-deals-with-questions
 
 ### Student CLASSBOARD 
 
-https://github.com/stephanesdr/chartSchool/wiki/Student-ask-questions
+1. Course resume : 
 
-https://github.com/stephanesdr/chartSchool/wiki/Student-change-step
+2. Step list : https://github.com/stephanesdr/chartSchool/wiki/Student-change-step
 
-https://github.com/stephanesdr/chartSchool/wiki/Student-vote-for-questions
+3. Questions : https://github.com/stephanesdr/chartSchool/wiki/Student-ask-questions
+
+4. Votes : https://github.com/stephanesdr/chartSchool/wiki/Student-vote-for-questions
+
+5. Online students list : 
 
