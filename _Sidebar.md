@@ -1,6 +1,6 @@
-[Sprint-1](https://github.com/stephanesdr/chartSchool/wiki/Index---USER-STORIES---SPRINT-1)
+[User stories - Sprint - 1](https://github.com/stephanesdr/chartSchool/wiki/Index---USER-STORIES---SPRINT-1)
 
-[Sprint-2](https://github.com/stephanesdr/chartSchool/wiki/Index---USER-STORIES---SPRINT-2)
+[User stories - Sprint - 2](https://github.com/stephanesdr/chartSchool/wiki/Index---USER-STORIES---SPRINT-2)
 
 [Client review](https://github.com/stephanesdr/chartSchool/wiki/Client-review)
 
