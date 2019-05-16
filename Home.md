@@ -22,6 +22,6 @@ https://github.com/stephanesdr/chartSchool/wiki/Index---USER-STORIES---SPRINT-1
 
 https://github.com/stephanesdr/chartSchool/wiki/Index---USER-STORIES---SPRINT-2
 
-### [DataBase Visualization](link)
+### DataBase Visualisation
 ![db_schoolChart_2](https://user-images.githubusercontent.com/38986273/57844472-6b620680-77d0-11e9-9a3c-edb82d6dd233.png)
 
