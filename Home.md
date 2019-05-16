@@ -26,3 +26,4 @@ https://github.com/stephanesdr/chartSchool/wiki/Problem-solved
 
 ### [DataBase Visualization](link)
 ![DB](link)
+file:///home/redcozmo/Documents/THPNEXT/THP-NEXT-Project2/db_schoolChart_2.png
