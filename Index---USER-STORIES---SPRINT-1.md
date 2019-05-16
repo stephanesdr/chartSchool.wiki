@@ -21,7 +21,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 # During a course
 
-### Teacher CLASSBOARD 
+### Teacher COURSEBOARD 
 
 1. Course resume : 
 
@@ -31,7 +31,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 4. Questions : https://github.com/stephanesdr/chartSchool/wiki/Teacher-deals-with-questions
 
-### Student CLASSBOARD 
+### Student COURSEBOARD 
 
 1. Course resume : 
 
