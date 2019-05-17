@@ -25,7 +25,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 1. Course resume : https://github.com/stephanesdr/chartSchool/wiki/Teacher-and-Student-see-a-course
 
-2. Step list : 
+2. Step list : https://github.com/stephanesdr/chartSchool/wiki/Teacher-see-steps-progression
 
 3. Online students : https://github.com/stephanesdr/chartSchool/wiki/Teacher-see-list-of-students
 
