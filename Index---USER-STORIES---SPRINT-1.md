@@ -15,7 +15,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 ### Student DASHBOARD
 
-1. List of courses :
+1. List of courses : 
 
 2. List of teachers :
 
@@ -23,7 +23,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 ### Teacher COURSEBOARD 
 
-1. Course resume : 
+1. Course resume : https://github.com/stephanesdr/chartSchool/wiki/Teacher-and-Student-see-a-course
 
 2. Step list : 
 
@@ -33,7 +33,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 ### Student COURSEBOARD 
 
-1. Course resume : 
+1. Course resume : https://github.com/stephanesdr/chartSchool/wiki/Teacher-and-Student-see-a-course
 
 2. Step list : https://github.com/stephanesdr/chartSchool/wiki/Student-change-step
 
