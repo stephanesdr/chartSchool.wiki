@@ -10,4 +10,4 @@
 
 [DB](https://user-images.githubusercontent.com/38986273/57916861-05d74e00-7894-11e9-94d8-b71a3886d288.png)
 
-[Structure_html](https://github.com/stephanesdr/chartSchool/wiki/structure_html_webapp)
+[Structure html](https://github.com/stephanesdr/chartSchool/wiki/structure_html_webapp)
