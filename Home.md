@@ -2,5 +2,5 @@
 
 ## Team : MargVander, Picasso6, stephanesdr, redcozmo
 
-![db_schoolChart_3](https://user-images.githubusercontent.com/38986273/57856541-99097880-77ed-11e9-842f-953a775eda89.png)
+![db_schoolChart_3](https://user-images.githubusercontent.com/38986273/57916861-05d74e00-7894-11e9-94d8-b71a3886d288.png)
 
