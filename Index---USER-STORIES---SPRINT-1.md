@@ -17,7 +17,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 1. List of courses : https://github.com/stephanesdr/chartSchool/wiki/Student-consult-its-courses
 
-2. List of teachers :
+2. List of teachers : https://github.com/stephanesdr/chartSchool/wiki/Student-see-list-of-teachers
 
 # During a course
 
