@@ -7,7 +7,7 @@ Feature : Course consulting
      I want to consult my courses
      Because I want to modify one
      When I click on « Courses » button on the sidebar
-     Then I see all card of courses with necessary informations
+     Then I see all card of courses with necessary information
      And I can go to create one course
 ```
 
