@@ -1,0 +1,33 @@
+``` go
+Feature : Manage Groups of Students
+```
+```go
+   Scenario : Teacher create a group of students
+     As an registered Teacher
+     I want to create a group of Students
+     Because I don't want to add students one-by-one
+     Given I am on the dashboard
+     And I click on "create a group of students"
+     Then I can add students already registered by name
+     And then I click on "create the group"
+     And I am redirect to the list of groups
+```
+```go
+   Scenario : Teacher consult and update Groups
+     As an registered Teacher
+     I want to see my Groups of Students
+     Because I want to add or delete one from a group
+     Given I am on the dashboard
+     And I click on "List of groups"
+     And I click on one of the Groups
+     Then I can add or delete Students
+```
+```go
+   Scenario : Teacher delete a Group
+     As an registered Teacher
+     I want to delete Groups of Students
+     Because this Group is no longer available
+     Given I am on the dashboard
+     And I click on "List of groups"
+     Then I can delete a Group
+```
