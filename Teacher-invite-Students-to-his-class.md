@@ -24,9 +24,6 @@ Feature : Attendance creation
      And they create an account
      And they get attended to the class 
 ```
-``` go
-Feature : Attendance creation
-```
 ```go
    Scenario : Teacher invite a group of students
      As an registered teacher
