@@ -15,7 +15,7 @@ Feature : Student list
    Scenario : Teacher see list of Students
      As an registered Teacher
      I want to see my list of Students
-     Because I want to see profile off one off them
+     Because I want to see profile of one of them
      Given I am on my dashboard
      When I click on "Student list"
      Then I can the see list
