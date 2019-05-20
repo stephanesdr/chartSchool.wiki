@@ -11,7 +11,7 @@ Feature : Course creation
      And I fullfill the field with the name and the description of each Steps
      And I click « Create »
      Then my Course is created
-     And I see the Course in the sidebar with all my classes 
+     And I see the Course in the sidebar with all my Courses 
 ```
 ```go
    Scenario : Teacher create incorrectly a Course
