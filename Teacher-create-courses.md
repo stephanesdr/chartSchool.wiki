@@ -6,7 +6,7 @@ Feature : Course creation
      As an registered Teacher
      I want to create a new Course
      Because I want to have a support to teach
-     When I click on « New Course »
+     When I click on « New course »
      And I fullfill the field with the name and the description of the Course
      And I fullfill the field with the name and the description of each Steps
      And I click « Create »
@@ -18,7 +18,7 @@ Feature : Course creation
      As an registered Teacher
      I want to create a new Course
      Because I want to have a support to teach
-     When I click on « New Course »
+     When I click on « New course »
      And I forget to enter information in some fields
      And I click « Create »
      Then my class is not creator
