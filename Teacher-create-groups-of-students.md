@@ -9,6 +9,6 @@ Feature : Create group of students
      Given I am on the dashboard
      And I click on "create a group of students"
      Then I can add students already registered by name
-     And then I click on create the group
+     And then I click on "create the group"
      And I am redirect to the list of groups
 ```
