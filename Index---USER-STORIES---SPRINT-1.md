@@ -41,4 +41,4 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 4. Votes : https://github.com/stephanesdr/chartSchool/wiki/Student-vote-for-questions
 
-5. Online students list : 
+5. Online students list : https://github.com/stephanesdr/chartSchool/wiki/Student-see-list-of-students
