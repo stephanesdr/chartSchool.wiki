@@ -21,6 +21,6 @@ Feature : Course creation
      When I click on « New course »
      And I forget to enter information in some fields
      And I click « Create »
-     Then my class is not creator
+     Then my Course is not creator
      And I see « You’re course failed to be created" 
 ```
