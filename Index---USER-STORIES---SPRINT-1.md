@@ -5,7 +5,7 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 ### Teacher DASHBOARD 
 
-1. Create a course : https://github.com/stephanesdr/chartSchool/wiki/Teacher-create-classes
+1. Create a course : https://github.com/stephanesdr/chartSchool/wiki/Teacher-create-courses
 
 2. List of courses : https://github.com/stephanesdr/chartSchool/wiki/Teacher-consult-its-courses
 
