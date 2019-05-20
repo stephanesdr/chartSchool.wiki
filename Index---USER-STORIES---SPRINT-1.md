@@ -13,6 +13,8 @@ https://github.com/stephanesdr/chartSchool/wiki/Authentification
 
 4. Add students to course : https://github.com/stephanesdr/chartSchool/wiki/Teacher-invite-Students-to-his-class
 
+5. Create group of students : https://github.com/stephanesdr/chartSchool/wiki/Teacher-create-groups-of-students
+
 ### Student DASHBOARD
 
 1. List of courses : https://github.com/stephanesdr/chartSchool/wiki/Student-consult-its-courses
