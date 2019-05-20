@@ -2,6 +2,8 @@
 
 [User stories - Sprint - 2](https://github.com/stephanesdr/chartSchool/wiki/Index---USER-STORIES---SPRINT-2)
 
+[Issues scores](https://github.com/stephanesdr/chartSchool/wiki/Issues-scores)
+
 [Client review](https://github.com/stephanesdr/chartSchool/wiki/Client-review)
 
 [Issues](https://github.com/stephanesdr/chartSchool/wiki/Issues)
