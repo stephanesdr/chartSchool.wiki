@@ -6,7 +6,7 @@
 
 * Un élève peut être prof et vice-versa. Qu'un seul modèle DEVISE ! Il faut donc bien faire les migrations sans perdre de données.
 
-* En tant que prof : je prépare un cours et je peux le réutiliser. Notion de classe et de cours. Le prof prépare son cours et donne une classe avec son cours. Comme ça cela permet au prof de faire évoluer son cours. Il y a donc pour un prof : créer un cours et donner un cours
+* En tant que prof : je prépare un cours et je peux le réutiliser. Notion de classe et de cours. Le prof prépare son cours et donne une classe avec son cours. Cela permet au prof de faire évoluer son cours. Il y a donc pour un prof : créer un cours et donner un cours
 
 * Pour un élève le cours doit aussi être archivé pour qu'il puisse y revenir.
 
