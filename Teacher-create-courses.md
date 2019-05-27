@@ -6,21 +6,11 @@ Feature : Course creation
      As an registered Teacher
      I want to create a new Course
      Because I want to have a support to teach
-     When I click on « New course »
-     And I fullfill the field with the name and the description of the Course
-     And I fullfill the field with the name and the description of each Steps
-     And I click « Create »
+     When I click on "My templates"
+     And I click on a template
+     And I click on "create a course with that template"
+     And I enter dates
+     And I click on "Ok"
      Then my Course is created
      And I see the Course in the sidebar with all my Courses 
-```
-```go
-   Scenario : Teacher create incorrectly a Course
-     As an registered Teacher
-     I want to create a new Course
-     Because I want to have a support to teach
-     When I click on « New course »
-     And I forget to enter information in some fields
-     And I click « Create »
-     Then my Course is not creator
-     And I see « You’re course failed to be created" 
 ```
