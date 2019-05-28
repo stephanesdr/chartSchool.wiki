@@ -10,4 +10,4 @@
 
 * Pour un élève le cours doit aussi être archivé pour qu'il puisse y revenir.
 
-* Deux cours peuvent être donnés en même temps !! Genre le prof fait deux TD à deux classes différentes. Donc en fait la notion de cours n'est pas bornée au start_time et end_time. Un cours n'es pas forcément fermé après le end_time et les élèves peuvent encore poser des questions.
+* Deux cours peuvent être donnés en même temps !! Genre le prof fait deux TD à deux classes différentes. Donc en fait la notion de cours n'est pas bornée au start_time et end_time. Un cours n'est pas forcément fermé après le end_time et les élèves peuvent encore poser des questions.
